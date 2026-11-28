@@ -2,11 +2,11 @@
 
 **A one-question site: did the Denver Broncos lose their last game?**
 
-[![Live](https://img.shields.io/badge/live-didthebroncoslose.com-brightgreen)](https://didthebroncoslose.com)
+[![Live](https://img.shields.io/badge/live-DidTheBroncosLose.com-brightgreen)](https://didthebroncoslose.com)
 [![Cloudflare Pages](https://img.shields.io/badge/hosted-Cloudflare%20Pages-F38020)](https://didthebroncoslose.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-Live at [didthebroncoslose.com](https://didthebroncoslose.com).
+Live at [DidTheBroncosLose.com](https://didthebroncoslose.com).
 
 A huge YES / NO / TIE / LIVE / WAIT, a one-line recap, and a navy-and-orange scoreboard with quarter-by-quarter scores. No framework, no bundler, no dependencies.
 
